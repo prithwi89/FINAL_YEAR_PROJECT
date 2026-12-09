@@ -1,0 +1,8 @@
+tensorflow>=2.13
+numpy
+pandas
+scikit-learn
+matplotlib
+pillow
+streamlit
+anthropic   # optional: LLM-powered chatbot answers (set ANTHROPIC_API_KEY)

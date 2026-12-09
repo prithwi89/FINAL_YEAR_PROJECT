@@ -1,0 +1,43 @@
+path,Bird-drop,Clean,Dusty,Electrical-damage,Physical-Damage,Snow-Covered,note,model
+D:\proj_prog\feedback\images\fb_1795972297454.png,0,0,1,0,0,0,"It must be classified as ""Dusty"".",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795973946099.png,0,0,0,0,1,0,recognise the pattern this is kind of the Physical damage.,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795975921839.png,0,0,0,1,1,0,This kind of images are both of electrical damage and physical damage.,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795976109922.png,0,1,0,0,0,0,recognise the pattern,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795976334439.png,0,0,0,0,1,0,this kind of images are strictly under the physical damage where the solar panels are bended.,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795977369004.png,0,0,0,0,1,0,"Misclassified as low confidence; actual defect is Physical-Damage.
+Visual cues: Severe front-glass fracturing, peeling/delaminating top protective layer (encapsulant/sheet), and broken cell edges along the lower and right frame.
+Context/Edge-case note: Bright diagonal glare across the peeling film and sandy ground background caused low model confidence, but structural breakage and surface delamination clearly indicate Physical-Damage (no electrical burn marks or snow/dust occlusion",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795980122120.png,0,0,0,0,1,0,"Misclassified or missed on BIRD DROP AND CLEAN image; actual defect is severe Physical-Damage (cracking).
+Visual cues: High-impact ""shatter"" or ""spiderweb"" patterns emanating from an impact point on the middle-right. There are dense, radiating linear micro-cracks (bright/dark disjointed streaks) and fragments cutting across grid lines (busbars) and dark inactive (isolated) cell fragments.
+Context/Edge-case note: This is an EL (electroluminescence) grayscale image, not a standard natural-light photograph. Massive impact-induced fracturing disrupts the electrical path (creating dark/dead zones in the EL response) but is fundamentally driven by Physical-Damage.",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795980382154.png,0,0,0,0,1,0,"Misclassified as low confidence / unknown; actual defect is severe Physical-Damage (glass fracturing).
+Visual cues: Clear high-impact ""shatter"" or ""spiderweb"" patterns emanating from the middle-left with dense, radiating fracture lines cutting across grid lines (busbars) and highly visible structural surface breakage.
+Context/Edge-case note: Close-up macro view of a heavily cracked/shattered glass surface with no frame or background context, which can trigger low confidence if the model confuses dense white fracture lines with glare, frost, or visual noise",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795980484035.png,0,0,0,0,1,0,"Misclassified as ELECTRICAL DAMAGE(EL); actual defect is severe Physical-Damage (glass fracturing).
+Visual cues: Clear high-impact ""shatter"" or ""spiderweb"" patterns emanating from the middle-left with dense, radiating fracture lines cutting across grid lines (busbars) and highly visible structural surface breakage.
+Context/Edge-case note: Close-up macro view of a heavily cracked/shattered glass surface with no frame or background context, which can trigger low confidence if the model confuses dense white fracture lines with glare, frost, or visual noise",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1795980588177.png,0,0,0,0,1,0,"Misclassified as BIRD DROP; actual defect is severe Physical-Damage (glass fracturing).
+Visual cues: Clear high-impact ""shatter"" or ""spiderweb"" patterns emanating from the middle-left with dense, radiating fracture lines cutting across grid lines (busbars) and highly visible structural surface breakage.
+Context/Edge-case note: Close-up macro view of a heavily cracked/shattered glass surface with no frame or background context, which can trigger low confidence if the model confuses dense white fracture lines with glare, frost, or visual noise",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796208038468.png,0,0,1,0,0,0,"This image shows a solar panel covered in dust and dirt deposits. 
+The dark patches are caused by dust accumulation, not electrical damage. 
+This kind of image strictly comes under the Dusty class.",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796210019977.png,0,0,1,0,0,0,"This image shows a solar panel covered in dust and dirt deposits. 
+The dark patches are caused by dust accumulation, not electrical damage. 
+This kind of image strictly comes under the Dusty class.",mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796210090230.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796210668421.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796211000874.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796211062416.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796211111183.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796211294933.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796211466991.png,1,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796211768367.png,1,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog\feedback\images\fb_1796211956399.png,0,1,0,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog_Final\feedback\images\fb_1796244727493.png,0,1,0,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog_Final\feedback\images\fb_1796244813419.png,0,1,0,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog_Final\feedback\images\fb_1796245157196.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog_Final\feedback\images\fb_1796245746910.png,0,1,0,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog_Final\feedback\images\fb_1796246051314.png,0,0,0,0,1,0,,mobilenet_ft_multilabel
+D:\proj_prog_Final\feedback\images\fb_1796246159878.png,0,0,1,0,0,0,,mobilenet_ft_multilabel
+D:\proj_prog_Final\feedback\images\fb_1796246214693.png,0,0,0,0,1,0,,mobilenet_ft_multilabel

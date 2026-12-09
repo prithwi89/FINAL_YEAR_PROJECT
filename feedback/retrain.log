@@ -1,0 +1,890 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795973947.949744    2412 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795973951.154015    2412 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795973954.698664    2412 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/6
+13/13 - 25s - 2s/step - loss: 0.1583 - val_loss: 0.1625
+Epoch 2/6
+13/13 - 11s - 864ms/step - loss: 0.1514 - val_loss: 0.1483
+Epoch 3/6
+13/13 - 11s - 828ms/step - loss: 0.1354 - val_loss: 0.1804
+Epoch 4/6
+13/13 - 12s - 886ms/step - loss: 0.1248 - val_loss: 0.1368
+Epoch 5/6
+13/13 - 11s - 842ms/step - loss: 0.1295 - val_loss: 0.1554
+Epoch 6/6
+13/13 - 10s - 770ms/step - loss: 0.1089 - val_loss: 0.1569
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795975923.917577   30964 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795975927.420057   30964 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795975930.564386   30964 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 22s - 865ms/step - loss: 0.1519 - val_loss: 0.1387
+Epoch 2/4
+26/26 - 14s - 530ms/step - loss: 0.1410 - val_loss: 0.1419
+Epoch 3/4
+26/26 - 14s - 538ms/step - loss: 0.1342 - val_loss: 0.1333
+Epoch 4/4
+26/26 - 14s - 536ms/step - loss: 0.1303 - val_loss: 0.1109
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795976111.760783    6740 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795976114.649483    6740 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795976117.765930    6740 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 24s - 916ms/step - loss: 0.1616 - val_loss: 0.1765
+Epoch 2/4
+26/26 - 14s - 522ms/step - loss: 0.1471 - val_loss: 0.1486
+Epoch 3/4
+26/26 - 14s - 553ms/step - loss: 0.1414 - val_loss: 0.1404
+Epoch 4/4
+26/26 - 14s - 540ms/step - loss: 0.1312 - val_loss: 0.1496
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795976336.074379   31788 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795976338.469266   31788 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795976341.252864   31788 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 22s - 861ms/step - loss: 0.1616 - val_loss: 0.1257
+Epoch 2/4
+26/26 - 14s - 531ms/step - loss: 0.1421 - val_loss: 0.1710
+Epoch 3/4
+26/26 - 14s - 540ms/step - loss: 0.1508 - val_loss: 0.1526
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795976418.525759   33640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795976421.010186   33640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795976423.901046   33640 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 21s - 825ms/step - loss: 0.1577 - val_loss: 0.1432
+Epoch 2/4
+26/26 - 13s - 508ms/step - loss: 0.1313 - val_loss: 0.1215
+Epoch 3/4
+26/26 - 13s - 517ms/step - loss: 0.1380 - val_loss: 0.1183
+Epoch 4/4
+26/26 - 15s - 563ms/step - loss: 0.1274 - val_loss: 0.1484
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795977370.999846   17640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795977374.082949   17640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795977377.101451   17640 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 23s - 884ms/step - loss: 0.1587 - val_loss: 0.1827
+Epoch 2/4
+26/26 - 15s - 560ms/step - loss: 0.1451 - val_loss: 0.1352
+Epoch 3/4
+26/26 - 14s - 525ms/step - loss: 0.1368 - val_loss: 0.1522
+Epoch 4/4
+26/26 - 14s - 529ms/step - loss: 0.1247 - val_loss: 0.1476
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980123.852741   13808 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980126.535358   13808 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795980129.157624   13808 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 26s - 983ms/step - loss: 0.1690 - val_loss: 0.1369
+Epoch 2/4
+26/26 - 14s - 531ms/step - loss: 0.1375 - val_loss: 0.1418
+Epoch 3/4
+26/26 - 13s - 510ms/step - loss: 0.1307 - val_loss: 0.1462
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980384.054504   11724 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980386.965595   11724 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795980389.966339   11724 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 23s - 883ms/step - loss: 0.1599 - val_loss: 0.1447
+Epoch 2/4
+26/26 - 14s - 526ms/step - loss: 0.1432 - val_loss: 0.1492
+Epoch 3/4
+26/26 - 14s - 540ms/step - loss: 0.1248 - val_loss: 0.1152
+Epoch 4/4
+26/26 - 14s - 526ms/step - loss: 0.1361 - val_loss: 0.1390
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980485.920023   21648 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980488.844419   21648 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795980491.919588   21648 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 23s - 879ms/step - loss: 0.1591 - val_loss: 0.1441
+Epoch 2/4
+26/26 - 14s - 543ms/step - loss: 0.1475 - val_loss: 0.1450
+Epoch 3/4
+26/26 - 14s - 548ms/step - loss: 0.1371 - val_loss: 0.1981
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980590.109624   10748 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1795980593.149949   10748 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1795980596.107320   10748 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Epoch 1/4
+26/26 - 25s - 968ms/step - loss: 0.1603 - val_loss: 0.1459
+Epoch 2/4
+26/26 - 14s - 523ms/step - loss: 0.1340 - val_loss: 0.1454
+Epoch 3/4
+26/26 - 13s - 511ms/step - loss: 0.1356 - val_loss: 0.1223
+Epoch 4/4
+26/26 - 13s - 511ms/step - loss: 0.1346 - val_loss: 0.1612
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796208040.383699    7576 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796208044.449201    7576 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796208047.439576    7576 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+Traceback (most recent call last):
+  File "D:\proj_prog\retrain_from_feedback.py", line 186, in <module>
+    main()
+    ~~~~^^
+  File "D:\proj_prog\retrain_from_feedback.py", line 174, in main
+    one_round(LIVE if os.path.exists(LIVE) else base)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\proj_prog\retrain_from_feedback.py", line 115, in one_round
+    print(f"Corrected images: {n_original}  \u2192  "
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+          f"with augmentation: {n_aug} samples")
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Python314\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode character '\u2192' in position 22: character maps to <undefined>
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796210021.524652   13448 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796210025.369420   13448 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796210028.172693   13448 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 12  ->  with augmentation: 108 samples
+Training set: 1145 images (929 original + 216 feedback+aug)
+Epoch 1/4
+36/36 - 24s - 654ms/step - loss: 0.2947 - val_loss: 0.0830
+Epoch 2/4
+36/36 - 16s - 449ms/step - loss: 0.3037 - val_loss: 0.0844
+Epoch 3/4
+36/36 - 17s - 477ms/step - loss: 0.3019 - val_loss: 0.0860
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+F1 before: 0.9002
+F1 after:  0.9016
+Drop:      -0.0014 (allowed: 0.02)
+✅ Model accepted and saved.
+Corrected images: 13  ->  with augmentation: 117 samples
+Training set: 1163 images (929 original + 234 feedback+aug)
+Epoch 1/4
+37/37 - 23s - 621ms/step - loss: 0.3133 - val_loss: 0.0844
+Epoch 2/4
+37/37 - 17s - 451ms/step - loss: 0.3013 - val_loss: 0.0861
+Epoch 3/4
+37/37 - 16s - 445ms/step - loss: 0.2808 - val_loss: 0.0879
+F1 before: 0.9016
+F1 after:  0.9002
+Drop:      0.0014 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796210670.077913   25784 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796210674.005064   25784 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796210677.060275   25784 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 14  ->  with augmentation: 126 samples
+Training set: 1181 images (929 original + 252 feedback+aug)
+Epoch 1/4
+37/37 - 24s - 640ms/step - loss: 0.3007 - val_loss: 0.0861
+Epoch 2/4
+37/37 - 17s - 447ms/step - loss: 0.2949 - val_loss: 0.0880
+Epoch 3/4
+37/37 - 16s - 445ms/step - loss: 0.2837 - val_loss: 0.0899
+F1 before: 0.9002
+F1 after:  0.8978
+Drop:      0.0024 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211002.695366   35384 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211006.466172   35384 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796211009.413543   35384 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 15  ->  with augmentation: 135 samples
+Training set: 1199 images (929 original + 270 feedback+aug)
+Epoch 1/4
+38/38 - 24s - 638ms/step - loss: 0.2983 - val_loss: 0.0882
+Epoch 2/4
+38/38 - 17s - 446ms/step - loss: 0.3003 - val_loss: 0.0904
+Epoch 3/4
+38/38 - 17s - 446ms/step - loss: 0.2921 - val_loss: 0.0928
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+F1 before: 0.8978
+F1 after:  0.8972
+Drop:      0.0006 (allowed: 0.02)
+✅ Model accepted and saved.
+Corrected images: 16  ->  with augmentation: 144 samples
+Training set: 1217 images (929 original + 288 feedback+aug)
+Epoch 1/4
+39/39 - 24s - 614ms/step - loss: 0.2928 - val_loss: 0.0906
+Epoch 2/4
+39/39 - 18s - 452ms/step - loss: 0.2977 - val_loss: 0.0933
+Epoch 3/4
+39/39 - 17s - 447ms/step - loss: 0.2878 - val_loss: 0.0959
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+F1 before: 0.8972
+F1 after:  0.8994
+Drop:      -0.0021 (allowed: 0.02)
+✅ Model accepted and saved.
+Corrected images: 17  ->  with augmentation: 153 samples
+Training set: 1235 images (929 original + 306 feedback+aug)
+Epoch 1/4
+39/39 - 28s - 707ms/step - loss: 0.3171 - val_loss: 0.0933
+Epoch 2/4
+39/39 - 20s - 518ms/step - loss: 0.2989 - val_loss: 0.0961
+Epoch 3/4
+39/39 - 20s - 503ms/step - loss: 0.2958 - val_loss: 0.0991
+F1 before: 0.8994
+F1 after:  0.8986
+Drop:      0.0008 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211296.678359   17640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211300.607081   17640 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796211303.956550   17640 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 18  ->  with augmentation: 162 samples
+Training set: 1253 images (929 original + 324 feedback+aug)
+Epoch 1/4
+40/40 - 25s - 627ms/step - loss: 0.3013 - val_loss: 0.0962
+Epoch 2/4
+40/40 - 17s - 430ms/step - loss: 0.2845 - val_loss: 0.0991
+Epoch 3/4
+40/40 - 18s - 438ms/step - loss: 0.2757 - val_loss: 0.1019
+F1 before: 0.8986
+F1 after:  0.8969
+Drop:      0.0017 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211468.686146   35860 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211472.484871   35860 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796211475.398182   35860 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 19  ->  with augmentation: 171 samples
+Training set: 1271 images (929 original + 342 feedback+aug)
+Epoch 1/4
+40/40 - 25s - 617ms/step - loss: 0.3042 - val_loss: 0.0996
+Epoch 2/4
+40/40 - 17s - 419ms/step - loss: 0.3021 - val_loss: 0.1028
+Epoch 3/4
+40/40 - 18s - 452ms/step - loss: 0.3004 - val_loss: 0.1062
+F1 before: 0.8969
+F1 after:  0.8924
+Drop:      0.0045 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211770.002293    5864 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211773.802312    5864 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796211777.161126    5864 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 20  ->  with augmentation: 180 samples
+Training set: 1289 images (929 original + 360 feedback+aug)
+Epoch 1/4
+41/41 - 24s - 592ms/step - loss: 0.3103 - val_loss: 0.1025
+Epoch 2/4
+41/41 - 17s - 424ms/step - loss: 0.3063 - val_loss: 0.1060
+Epoch 3/4
+41/41 - 18s - 432ms/step - loss: 0.2815 - val_loss: 0.1093
+F1 before: 0.8924
+F1 after:  0.8873
+Drop:      0.0051 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211957.964199   10536 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796211961.683968   10536 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796211964.648166   10536 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 21  ->  with augmentation: 189 samples
+Training set: 1307 images (929 original + 378 feedback+aug)
+Epoch 1/4
+41/41 - 25s - 620ms/step - loss: 0.3221 - val_loss: 0.1064
+Epoch 2/4
+41/41 - 17s - 422ms/step - loss: 0.3159 - val_loss: 0.1104
+Epoch 3/4
+41/41 - 17s - 425ms/step - loss: 0.3004 - val_loss: 0.1142
+F1 before: 0.8873
+F1 after:  0.8837
+Drop:      0.0036 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796244729.960246   12108 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796244734.701483   12108 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796244739.439233   12108 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1796244748.819424    7148 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796210090230.png GetLastError: 3
+
+E0000 00:00:1796244748.819416   27804 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796211000874.png GetLastError: 3
+
+E0000 00:00:1796244748.819376   24020 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796210019977.png GetLastError: 3
+
+E0000 00:00:1796244748.819198    7652 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980484035.png GetLastError: 3
+
+E0000 00:00:1796244748.819168   25616 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795972297454.png GetLastError: 3
+
+E0000 00:00:1796244748.819190   36808 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795976334439.png GetLastError: 3
+
+E0000 00:00:1796244748.819393   15412 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796211062416.png GetLastError: 3
+
+E0000 00:00:1796244748.819185   18232 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795977369004.png GetLastError: 3
+
+E0000 00:00:1796244748.819199   25044 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795973946099.png GetLastError: 3
+
+E0000 00:00:1796244748.819387   18576 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796208038468.png GetLastError: 3
+
+E0000 00:00:1796244748.819259    4888 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795976109922.png GetLastError: 3
+
+E0000 00:00:1796244748.819285   20172 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980588177.png GetLastError: 3
+
+E0000 00:00:1796244748.819275   11352 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980122120.png GetLastError: 3
+
+E0000 00:00:1796244748.819247   21164 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795975921839.png GetLastError: 3
+
+E0000 00:00:1796244748.819378   16024 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796210668421.png GetLastError: 3
+
+E0000 00:00:1796244748.819199   31840 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980382154.png GetLastError: 3
+
+W0000 00:00:1796244748.821243   18232 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795977369004.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821439   16024 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796210668421.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821270   25616 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795972297454.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821260   36808 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795976334439.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821408   20172 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980588177.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821344    4888 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795976109922.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821455   11352 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980122120.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821439   21164 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795975921839.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821297   25044 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795973946099.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821339   18576 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796208038468.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821551   31840 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980382154.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821243   24020 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796210019977.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821270    7652 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980484035.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821240   27804 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796211000874.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821550   15412 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796211062416.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.821241    7148 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796210090230.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244748.822782   12108 local_rendezvous.cc:461] Local rendezvous is aborting with status: NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795972297454.png : The system cannot find the path specified.
+; No such process
+	 [[{{node ReadFile}}]]
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+tensorflow/core/common_runtime/executor.cc:1156
+tensorflow/core/kernels/data/experimental/map_and_batch_dataset_op.cc:281
+tensorflow/core/data/root_dataset.cc:248
+tensorflow/core/kernels/data/iterator_ops.cc:950
+tensorflow/core/common_runtime/single_threaded_executor.cc:449
+tensorflow/core/common_runtime/function.cc:1418
+
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795972297454.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795972297454.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795973946099.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795973946099.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795975921839.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795975921839.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795976109922.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795976109922.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795976334439.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795976334439.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795977369004.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795977369004.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980122120.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980122120.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980382154.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980382154.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980484035.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980484035.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980588177.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980588177.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796208038468.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796208038468.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796210019977.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796210019977.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796210090230.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796210090230.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796210668421.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796210668421.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211000874.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211000874.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211062416.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211062416.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211111183.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211111183.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211294933.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211294933.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211466991.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211466991.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211768367.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211768367.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211956399.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211956399.png'
+Corrected images: 22  ->  with augmentation: 30 samples
+Training set: 989 images (929 original + 60 feedback+aug)
+Traceback (most recent call last):
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 194, in <module>
+    main()
+    ~~~~^^
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 182, in main
+    one_round(LIVE if os.path.exists(LIVE) else base)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 135, in one_round
+    fit_before = correct_count(model, fb_ds, y_fb)
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 44, in correct_count
+    pred = (model.predict(ds, verbose=0) >= THRESHOLD).astype(int)
+            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 123, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "D:\proj_prog_Final\.venv\Lib\site-packages\tensorflow\python\framework\ops.py", line 6084, in raise_from_not_ok_status
+    raise core._status_to_exception(e) from None  # pylint: disable=protected-access
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tensorflow.python.framework.errors_impl.NotFoundError: {{function_node __wrapped__IteratorGetNext_output_types_2_device_/job:localhost/replica:0/task:0/device:CPU:0}} NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795972297454.png : The system cannot find the path specified.
+; No such process
+	 [[{{node ReadFile}}]] [Op:IteratorGetNext] name: 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796244815.940294   22892 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796244820.757972   22892 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796244824.858368   22892 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+E0000 00:00:1796244834.224332   31868 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796210668421.png GetLastError: 3
+
+E0000 00:00:1796244834.224135   17244 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796210090230.png GetLastError: 3
+
+E0000 00:00:1796244834.223994   27996 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795972297454.png GetLastError: 3
+
+E0000 00:00:1796244834.223945   33236 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980382154.png GetLastError: 3
+
+E0000 00:00:1796244834.224169   30472 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796211062416.png GetLastError: 3
+
+E0000 00:00:1796244834.223938   36500 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980122120.png GetLastError: 3
+
+E0000 00:00:1796244834.223874   17760 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795976109922.png GetLastError: 3
+
+E0000 00:00:1796244834.223980   24408 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980588177.png GetLastError: 3
+
+E0000 00:00:1796244834.223940    9740 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795980484035.png GetLastError: 3
+
+E0000 00:00:1796244834.223945   34604 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795976334439.png GetLastError: 3
+
+E0000 00:00:1796244834.224166   25760 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796210019977.png GetLastError: 3
+
+E0000 00:00:1796244834.224175   28544 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796211000874.png GetLastError: 3
+
+E0000 00:00:1796244834.223994   32380 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795975921839.png GetLastError: 3
+
+E0000 00:00:1796244834.224136    3752 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1796208038468.png GetLastError: 3
+
+E0000 00:00:1796244834.223874   27656 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795973946099.png GetLastError: 3
+
+E0000 00:00:1796244834.223938    7692 windows_file_system.cc:380] ERROR: GetSymbolicLinkTarget cannot open file for \\?\D:\proj_prog\feedback\images\fb_1795977369004.png GetLastError: 3
+
+W0000 00:00:1796244834.225796   27996 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795972297454.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225762   28544 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796211000874.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225762   25760 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796210019977.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225772    9740 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980484035.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225762   17244 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796210090230.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225763    3752 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796208038468.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225774   27656 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795973946099.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225791   17760 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795976109922.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225762   30472 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796211062416.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225772   34604 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795976334439.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225763   32380 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795975921839.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225790   24408 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980588177.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225901    7692 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795977369004.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225792   36500 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980122120.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225796   33236 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795980382154.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.225792   31868 op_kernel.cc:1934] OP_REQUIRES failed at whole_file_read_ops.cc:120 : NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1796210668421.png : The system cannot find the path specified.
+; No such process
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+
+W0000 00:00:1796244834.227605   22892 local_rendezvous.cc:461] Local rendezvous is aborting with status: NOT_FOUND: NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795972297454.png : The system cannot find the path specified.
+; No such process
+	 [[{{node ReadFile}}]]
+=== Source Location Trace: ===
+external/xla/xla/tsl/platform/errors.cc:181
+tensorflow/core/kernels/whole_file_read_ops.cc:44
+tensorflow/core/common_runtime/executor.cc:1156
+tensorflow/core/kernels/data/experimental/map_and_batch_dataset_op.cc:281
+tensorflow/core/data/root_dataset.cc:248
+tensorflow/core/kernels/data/iterator_ops.cc:950
+tensorflow/core/common_runtime/single_threaded_executor.cc:449
+tensorflow/core/common_runtime/function.cc:1418
+
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795972297454.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795972297454.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795973946099.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795973946099.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795975921839.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795975921839.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795976109922.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795976109922.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795976334439.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795976334439.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795977369004.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795977369004.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980122120.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980122120.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980382154.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980382154.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980484035.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980484035.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1795980588177.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1795980588177.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796208038468.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796208038468.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796210019977.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796210019977.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796210090230.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796210090230.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796210668421.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796210668421.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211000874.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211000874.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211062416.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211062416.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211111183.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211111183.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211294933.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211294933.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211466991.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211466991.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211768367.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211768367.png'
+[warn] could not augment D:\proj_prog\feedback\images\fb_1796211956399.png: [Errno 2] No such file or directory: 'D:\\proj_prog\\feedback\\images\\fb_1796211956399.png'
+Corrected images: 23  ->  with augmentation: 39 samples
+Training set: 1007 images (929 original + 78 feedback+aug)
+Traceback (most recent call last):
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 194, in <module>
+    main()
+    ~~~~^^
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 182, in main
+    one_round(LIVE if os.path.exists(LIVE) else base)
+    ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 135, in one_round
+    fit_before = correct_count(model, fb_ds, y_fb)
+  File "D:\proj_prog_Final\retrain_from_feedback.py", line 44, in correct_count
+    pred = (model.predict(ds, verbose=0) >= THRESHOLD).astype(int)
+            ~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\utils\traceback_utils.py", line 123, in error_handler
+    raise e.with_traceback(filtered_tb) from None
+  File "D:\proj_prog_Final\.venv\Lib\site-packages\tensorflow\python\framework\ops.py", line 6084, in raise_from_not_ok_status
+    raise core._status_to_exception(e) from None  # pylint: disable=protected-access
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tensorflow.python.framework.errors_impl.NotFoundError: {{function_node __wrapped__IteratorGetNext_output_types_2_device_/job:localhost/replica:0/task:0/device:CPU:0}} NewRandomAccessFile failed to Create/Open: D:\proj_prog\feedback\images\fb_1795972297454.png : The system cannot find the path specified.
+; No such process
+	 [[{{node ReadFile}}]] [Op:IteratorGetNext] name: 
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796245159.663790    4212 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796245164.088503    4212 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796245168.085469    4212 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 24  ->  with augmentation: 216 samples
+Training set: 1361 images (929 original + 432 feedback+aug)
+Epoch 1/4
+43/43 - 27s - 617ms/step - loss: 0.3360 - val_loss: 0.1109
+Epoch 2/4
+43/43 - 20s - 455ms/step - loss: 0.3238 - val_loss: 0.1152
+Epoch 3/4
+43/43 - 19s - 450ms/step - loss: 0.3233 - val_loss: 0.1193
+F1 before: 0.8837
+F1 after:  0.8811
+Drop:      0.0026 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796245749.636458   36480 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796245754.639462   36480 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796245758.517389   36480 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 25  ->  with augmentation: 225 samples
+Training set: 1379 images (929 original + 450 feedback+aug)
+Epoch 1/4
+44/44 - 26s - 590ms/step - loss: 0.3264 - val_loss: 0.1155
+Epoch 2/4
+44/44 - 20s - 454ms/step - loss: 0.3127 - val_loss: 0.1199
+Epoch 3/4
+44/44 - 19s - 442ms/step - loss: 0.2888 - val_loss: 0.1244
+F1 before: 0.8811
+F1 after:  0.8733
+Drop:      0.0078 (allowed: 0.02)
+✅ Model accepted and saved.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246054.134425   18496 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246058.842362   18496 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796246062.880085   18496 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 26  ->  with augmentation: 234 samples
+Training set: 1397 images (929 original + 468 feedback+aug)
+Epoch 1/4
+44/44 - 28s - 633ms/step - loss: 0.3153 - val_loss: 0.1203
+Epoch 2/4
+44/44 - 19s - 439ms/step - loss: 0.3210 - val_loss: 0.1249
+Epoch 3/4
+44/44 - 19s - 424ms/step - loss: 0.3052 - val_loss: 0.1293
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+F1 before: 0.8733
+F1 after:  0.8678
+Drop:      0.0055 (allowed: 0.02)
+❌ Model rejected - old model stays.
+Corrected images: 27  ->  with augmentation: 243 samples
+Training set: 1415 images (929 original + 486 feedback+aug)
+Epoch 1/4
+45/45 - 27s - 607ms/step - loss: 0.3219 - val_loss: 0.1208
+Epoch 2/4
+45/45 - 21s - 467ms/step - loss: 0.3172 - val_loss: 0.1250
+Epoch 3/4
+45/45 - 20s - 437ms/step - loss: 0.2969 - val_loss: 0.1296
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+F1 before: 0.8733
+F1 after:  0.8678
+Drop:      0.0055 (allowed: 0.02)
+❌ Model rejected - old model stays.
+Corrected images: 28  ->  with augmentation: 252 samples
+Training set: 1433 images (929 original + 504 feedback+aug)
+Epoch 1/4
+45/45 - 31s - 695ms/step - loss: 0.3183 - val_loss: 0.1196
+Epoch 2/4
+45/45 - 25s - 565ms/step - loss: 0.3161 - val_loss: 0.1239
+Epoch 3/4
+45/45 - 24s - 544ms/step - loss: 0.2956 - val_loss: 0.1282
+F1 before: 0.8733
+F1 after:  0.8682
+Drop:      0.0051 (allowed: 0.02)
+❌ Model rejected - old model stays.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246399.835466    5976 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246404.445073    5976 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796246408.208153    5976 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 28  ->  with augmentation: 252 samples
+Training set: 1433 images (929 original + 504 feedback+aug)
+Epoch 1/4
+45/45 - 26s - 572ms/step - loss: 0.3211 - val_loss: 0.1200
+Epoch 2/4
+45/45 - 20s - 445ms/step - loss: 0.3199 - val_loss: 0.1247
+Epoch 3/4
+45/45 - 20s - 453ms/step - loss: 0.3070 - val_loss: 0.1291
+F1 before: 0.8733
+F1 after:  0.8678
+Drop:      0.0055 (allowed: 0.02)
+❌ Model rejected - old model stays.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246644.623321   32216 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246648.626243   32216 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796246651.824430   32216 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 28  ->  with augmentation: 252 samples
+Training set: 1433 images (929 original + 504 feedback+aug)
+Epoch 1/4
+45/45 - 26s - 568ms/step - loss: 0.3009 - val_loss: 0.1204
+Epoch 2/4
+45/45 - 19s - 425ms/step - loss: 0.3159 - val_loss: 0.1253
+Epoch 3/4
+45/45 - 19s - 423ms/step - loss: 0.2964 - val_loss: 0.1301
+F1 before: 0.8733
+F1 after:  0.8678
+Drop:      0.0055 (allowed: 0.02)
+❌ Model rejected - old model stays.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246970.885399   25936 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796246974.659523   25936 port.cc:153] oneDNN custom operations are on. You may see slightly different numerical results due to floating-point round-off errors from different computation orders. To turn them off, set the environment variable `TF_ENABLE_ONEDNN_OPTS=0`.
+I0000 00:00:1796246977.989095   25936 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: SSE3 SSE4.1 SSE4.2 AVX AVX2 AVX512F AVX512_VNNI AVX512_BF16 FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+D:\proj_prog_Final\.venv\Lib\site-packages\keras\src\trainers\epoch_iterator.py:74: UserWarning: `shuffle=True` was passed, but will be ignored since the data `x` was provided as a tf.data.Dataset. The Dataset is expected to already be shuffled (via `.shuffle(buffer_size)`).
+  self.data_adapter = data_adapters.get_data_adapter(
+Corrected images: 28  ->  with augmentation: 252 samples
+Training set: 1433 images (929 original + 504 feedback+aug)
+Epoch 1/4
+45/45 - 26s - 587ms/step - loss: 0.3146 - val_loss: 0.1201
+Epoch 2/4
+45/45 - 18s - 407ms/step - loss: 0.3097 - val_loss: 0.1250
+Epoch 3/4
+45/45 - 18s - 399ms/step - loss: 0.3013 - val_loss: 0.1293
+F1 before: 0.8733
+F1 after:  0.8682
+Drop:      0.0051 (allowed: 0.02)
+❌ Model rejected - old model stays.

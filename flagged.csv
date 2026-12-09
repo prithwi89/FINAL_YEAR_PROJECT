@@ -1,0 +1,293 @@
+class,new_image,closest_val_or_test_image,distance
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_101_jpg.rf.29e9201842d0c65e135f383a1a0fabcd.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (97).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_103_jpg.rf.f56511345534e7b4de4d9d8a99e71697.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (103).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_10_jpg.rf.b6d034491ddffa23109d09d93e53e79a.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (112).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_11_jpg.rf.03262c718469158b4ea6ed1d48dd5c6a.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (110).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_11_jpg.rf.589df458810bf9dc52c20346e78dbb29.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (110).jpg,6
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_13_jpg.rf.9cad0e54d6ceae27f7d96eba0fe59487.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (117).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_15_jpg.rf.429efd092c42d44ff998d05763a80f7c.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (132).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_17_jpg.rf.ed4cd118a5b9afb1795a3501ccae9cbe.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (135).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_1_jpg.rf.4ba004961873ed4464a289458d314043.jpg,D:\DATASETS\DATASET-1\val\Bird-drop\Bird (102).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_21_jpg.rf.b9b2843c53fccc9f5f4397f04437abe8.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (140).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_27_jpg.rf.75caa4a4285f0a6d2ebe37891e5d544f.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (159).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_29_jpg.rf.aae950b0b5e2091f4278b0dc885dc0cd.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (162).jpg,2
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_31_jpg.rf.391a71046ed1bda62f81d88fe2338a96.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (164).jpg,2
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_33_jpg.rf.acf94cfe01ea5d09814413a2a73a0bf6.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (17).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_33_jpg.rf.ee4621c337e71ce2d6bc608ebc078754.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (17).jpg,4
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_35_jpg.rf.4ac6de0cf2824240f72501b0e44cb83c.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (143).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_37_jpg.rf.7451f86184fc798ca1666a0d1a48f533.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (140).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_39_jpg.rf.15699754f5f1e8237b7f155528727ad0.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (186).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_41_jpg.rf.661cb739bcd8dfbc69274cfbef5988ee.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (190).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_49_jpg.rf.69f8353a525df30ab427e2d8db6a56db.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (110).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_49_jpg.rf.f4515587385bc390be018dd9a3804b5d.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (110).jpg,8
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_53_jpg.rf.7f9bd5f8be696eb8c34aa653d284d832.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (1).jpeg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_5_jpg.rf.588ff49dde6de5554db825a178df42b0.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (104).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_61_jpg.rf.0b62261f9dabdea687c1bce48ebd9dc7.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (110).jpg,6
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_61_jpg.rf.35d5407b4289ac030597a9874a929c8a.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (110).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_61_jpg.rf.61af7b32d52fd61335aa0d3972634759.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (110).jpg,4
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_63_jpg.rf.ac46d76ca5b48a5dd3563af7b98097a8.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (47).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_65_jpg.rf.1c140e1a8fb96fa24aaa1be23a41d6c5.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (53).jpg,6
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_65_jpg.rf.1ccb70774dde3405db1aaf0dd434a71c.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (53).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_67_jpg.rf.22362a788c6c908b68b822a5ca40665f.jpg,D:\DATASETS\DATASET-1\val\Bird-drop\Bird (50).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_75_jpg.rf.2d46d5c4680b31184c2d75eb170fecda.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (166).jpg,2
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_77_jpg.rf.12a3a6c9a044cc318da8ce5659942dd8.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (7).jpg,8
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_77_jpg.rf.2f7b28ca29d04276f5f7b5689522943d.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (7).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_79_jpg.rf.97af8399f1346ceb306ec1d8f12e0437.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (5).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_81_jpg.rf.3c82723a1457948dc31e878c261e703c.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (72).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_83_jpg.rf.b3ec02503fff3a40bc2d9c87b859a272.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (73).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_93_jpg.rf.15f92072efde0536e29a5ffc3ace5cf2.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (83).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_95_jpg.rf.8130605f30dc03cfc8b45e479b8a49eb.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (119).jpg,0
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_95_jpg.rf.ccbeb5b9152eb2049f72123e1996a433.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (119).jpg,6
+Bird-drop,D:\DATASETS\NEW-DATASET\bird\Bird_drop_97_jpg.rf.abf9a79fd6024f186afe8db82dc5251e.jpg,D:\DATASETS\DATASET-1\train\Bird-drop\Bird (90).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_101_jpg.rf.4630c104a87d00d98696e9004b95aafc.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (37).jpg,2
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_104_jpg.rf.b0af0dc2f5f30d2a5c4719eea4026966.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (110).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_104_jpg.rf.fcb797eba6bd5e8436868c5e0500c83e.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (110).jpg,4
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_106_jpg.rf.e36c29e98816ce16712ac040ba59a3af.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (43).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_108_jpg.rf.16b9b78ccdc9333efbfd805289ee7527.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (47).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_10_jpg.rf.af3a20f62609174b4d581b932daa6af1.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (95).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_112_jpg.rf.d9f86251b2f15c611fec9f98798f69fd.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (52).jpg,2
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_114_jpg.rf.8da2b7b989590a7a5d6901875fccc66d.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (55).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_117_jpg.rf.b91017b2c22d9736b2050fc672c47447.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (60).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_121_jpg.rf.5a4bc0f5abe269e8de598c1b9d908401.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (62).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_121_jpg.rf.8f88341bfedbf155546e6f486d9de6ca.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (62).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_123_jpg.rf.5cb5837a10a1dffef32ef3284e47a2d0.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (63).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_125_jpg.rf.853b53f87b1071b423f5252df3173524.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (65).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_126_jpg.rf.1285ebb646aadf77862ae3f024c82004.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (111).jpg,4
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_126_jpg.rf.2e9cad8dd7a6e447960c1c026db80fd4.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (111).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_128_jpg.rf.3c87c7cef5b718947e6788b7399c9f5a.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (69).jpg,2
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_128_jpg.rf.ec7f51e7db28a94824d070db5a629cfb.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (69).jpg,8
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_12_jpg.rf.b8d671ce670ff189247f7859bd8992aa.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (99).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_132_jpg.rf.c63724e1ed018531b0f53a4c79b113a4.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (70).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_134_jpg.rf.c0a6c15b2f1803558439d99a30bcb038.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (71).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_13_jpg.rf.116acff0ca8f8d2ccf86c090d5ded04a.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (114).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_13_jpg.rf.e0a2de856bfd5b765a61b113a96b9fb3.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (114).jpg,6
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_143_jpg.rf.cdb363c3ad7689cdcc95bf7702cce90e.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (76).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_145_jpg.rf.1ae9d07ac2f6f934fed6d5d3e18ce28f.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (77).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_147_jpg.rf.9f4dea07f07e487d67bd521f1b475ec6.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (79).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_148_jpg.rf.3319654250c89ff10babce97ce16ce6b.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (112).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_150_jpg.rf.b6d834d1c2a2f3509e691539e06ea9c9.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (80).jpg,4
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_150_jpg.rf.fcf6b226ee0f9e117768ec5cb77ca2e5.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (80).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_152_jpg.rf.ca9ac11bfe3a2b7565c4c95b1979932c.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (85).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_154_jpg.rf.a0d8026700b26cd90eaf1bb89493c43c.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (86).jpg,2
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_156_jpg.rf.eeeee0e8624a6aae6659b7436ea92c98.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (19).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_57_jpg.rf.c9f3e0d4f86c33e322981e908c129bef.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (123).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_68_jpg.rf.99f8414cb1c5e6015ca8283aa514370b.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (125).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_70_jpg.rf.4efd895e701fc567c0f920951291d58d.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (130).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_75_jpg.rf.fb3b3079a08faf0538370024ef3a5c98.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (132).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_79_jpg.rf.17f1acf6e9bc18ed06336b52d55dcb20.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (146).jpg,4
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_79_jpg.rf.3acf8ac73a51d509d137fbe7889bd14d.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (146).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_82_jpg.rf.df4cd50b28750fcd8c877d063480dd46.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (109).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_86_jpg.rf.4ff1b11fde20687b97e55fc79ad126c0.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (187).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_90_jpg.rf.67f3de81f3f53e787f7557477e21a0ac.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (191).jpg,6
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_90_jpg.rf.c32c3e4c8446659bf773e8cddf050995.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (191).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_95_jpg.rf.fd29530ec538047f15e17cf2334c9f73.jpg,D:\DATASETS\DATASET-1\val\Clean\Clean (33).jpg,0
+Clean,D:\DATASETS\NEW-DATASET\clean\Clean_97_jpg.rf.bd0fe382ac28246754e7733aacd274be.jpg,D:\DATASETS\DATASET-1\train\Clean\Clean (35).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_100_jpg.rf.6b5ca3114390118e65e7640355169c0d.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (30).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_101_jpg.rf.0a51a2b706cf5b909d361109088d45a6.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (32).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_103_jpg.rf.8cf79ed26528775703e3b8b349992233.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (33).jpg,4
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_103_jpg.rf.afc3e2880049e98748a276842edc388b.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (33).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_105_jpg.rf.662d4cf14c8f4bac24899e8c87701364.jpg,D:\DATASETS\DATASET-1\val\Dusty\Dust (34).jpg,6
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_105_jpg.rf.89157d4fe53c03f1eb3b8269c4ced593.jpg,D:\DATASETS\DATASET-1\val\Dusty\Dust (34).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_107_jpg.rf.7784ac55bfd23b2c51af83e1bd09f1c8.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (2).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_111_jpg.rf.0e77d1dd2d7c315514b491cdb7a2b889.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (37).jpg,2
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_113_jpg.rf.1dfa6b55f313313cc1eef82cce3adb66.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (38).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_115_jpg.rf.869122d27713569ef97740a1327f5915.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (44).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_115_jpg.rf.d83456b4f3d5852d25061b7af635939f.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (44).jpg,4
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_117_jpg.rf.fc9278206c5d0e5b2ed2fe59de7bbe3b.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (47).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_119_jpg.rf.221d4c43b5b536d3478eb6a05f952487.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (49).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_121_jpg.rf.8b574ad125f59820064c5a74935d6b99.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (50).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_125_jpg.rf.3ff1ec66ffc836f23c5352345a98bbc0.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (56).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_127_jpg.rf.f582394e35d9495cb132dd7c8434919f.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (58).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_131_jpg.rf.7bb32e1c6d938ccb072b26be8f04cabd.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (6).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_133_jpg.rf.8cc9c1b41905178532a383c01db6a095.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (63).jpg,2
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_133_jpg.rf.d25980e2a5ec7a4e39720814d8b0392a.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (63).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_139_jpg.rf.8934eb1b0863a560249ae02ff2e7d034.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (70).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_139_jpg.rf.aaf60076aaa4344ab6ddc5292a129363.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (70).jpg,6
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_13_jpg.rf.8bccbfd8c551f25d060d19b0cfd2e50f.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (125).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_141_jpg.rf.03c390b01c9f55d5f1f2d43c641a09f8.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (71).jpg,6
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_141_jpg.rf.609256a096e080e0bb219f5026c403fb.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (71).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_145_jpg.rf.1a1d89afdf059c293caceb230c089513.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (8).jpg,2
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_149_jpg.rf.6209e2ff32ff446837de785cf6187c6d.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (85).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_15_jpg.rf.1d6996722616d68b7b7ea07fd4db19db.jpg,D:\DATASETS\DATASET-1\val\Dusty\Dust (126).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_163_jpg.rf.8d976dfe3382b6d990d6d16378c0ebed.jpg,D:\DATASETS\DATASET-1\val\Dusty\Dust (137).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_165_jpg.rf.9a727f5805cc913bb84bf4edee2f875e.jpg,D:\DATASETS\DATASET-1\val\Dusty\Dust (161).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_171_jpg.rf.74e7b5de6bcdffe5a3e60a7aabc9e1ea.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (183).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_173_jpg.rf.c9a16886780451a4534e823a8fb2fbbd.jpg,D:\DATASETS\DATASET-1\val\Dusty\Dust (34).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_175_jpg.rf.b118469ee7514d27bc2953d526490a25.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (11).jpg,2
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_185_jpg.rf.aa2b29cc1ea9c39743ffd7c90063343c.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (167).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_19_jpg.rf.76a84d1cd1c14a3d6af1a61b2aefd7fe.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (130).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_1_jpg.rf.00f5d240c430858499304b65aacc71e8.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (105).jpg,2
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_23_jpg.rf.cb481f2ae7807a860f7fdbb7783acff2.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (14).jpg,6
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_23_jpg.rf.d0b2f503ed65abb858811c900c97172e.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (14).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_29_jpg.rf.5dfec84331bad6fca3532caae0758751.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (156).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_31_jpg.rf.a360ab6d73c861a04ffa031bd6e70536.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (157).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_35_jpg.rf.1ca019b33c906fe60f250f9b4dc79be5.jpg,D:\DATASETS\DATASET-1\val\Dusty\Dust (159).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_3_jpg.rf.2b6fe03383f23a2e60591cc8cac051bc.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (108).jpg,2
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_41_jpg.rf.992669b6756200dbe213b201f5279ed9.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (163).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_43_jpg.rf.9600a8692eea0ded5dec224864933d29.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (164).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_49_jpg.rf.493c904f12eb1f6acacaab0a70bfe0d1.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (170).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_51_jpg.rf.53e954c6c7af1069502a32dd1d09e45e.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (171).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_53_jpg.rf.01386886791b2cc879c436ed36c8f1f4.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (16).jpg,6
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_53_jpg.rf.bf69d034dae537d015fab74a7930152d.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (16).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_55_jpg.rf.3ccc46663774c199ef58ea8f51c5d967.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (173).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_59_jpg.rf.98e7d7cfd8ec62f821d43d5bc8f44005.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (176).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_5_jpg.rf.57d3de7bcf0e316491407dd93e9357b5.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (11).jpg,8
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_5_jpg.rf.c2030dfdf94436acd9c604a3b1202498.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (11).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_61_jpg.rf.59f23b0a86ed9f09a520e75448834bc3.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (178).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_63_jpg.rf.feb3243a5cdceebf7075efdfe605669a.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (18).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_65_jpg.rf.772ae7de264c5737a2b1e7b05d27d5a0.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (180).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_69_jpg.rf.1cd360675a3a5367a35016d96955dbdc.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (182).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_83_jpg.rf.164076c4632ab32c03f316c931a75ca5.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (22).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_87_jpg.rf.3b59574727e2b0a54e723aba673ea341.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (24).jpg,0
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_87_jpg.rf.8dddab8ba9f678ce6bfb0035567e9018.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (24).jpg,8
+Dusty,D:\DATASETS\NEW-DATASET\DUST\Dusty_97_jpg.rf.eee749a41b2b8de3b5a5c58befc88087.jpg,D:\DATASETS\DATASET-1\train\Dusty\Dust (180).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_103_jpg.rf.7ade37954d14fcc8fcbd5e58a5059f01.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (21).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_105_jpg.rf.0ce49d39eed5f2ca7707aed733413bc9.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (22).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_107_jpg.rf.dce1be4c260d4cbf87e7e1b871510ef6.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (45).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_107_jpg.rf.f0fc36fe8ef96b707c7119e4554e6c48.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (45).jpg,4
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_111_jpg.rf.37a025da7a34650c323c7266cc4a4c56.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (49).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_111_jpg.rf.ba7bcaca946f245b23bbe6698af6811d.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (49).jpg,6
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_113_jpg.rf.36b5c8bb3e8da29e1057039630cfeb26.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (106).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_115_jpg.rf.4e55372f7b0e3e13288476f06ab8573e.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (55).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_117_jpg.rf.681ff2792c89401c654328b20bcac292.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (117).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_117_jpg.rf.796127bf7a7f9112236c1cd6a8cdf05d.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (117).jpg,2
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_119_jpg.rf.3310af49a7ae76f7bda9d9b04de2da8a.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (60).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_11_jpg.rf.1a94a51ede9b47679edb021e7ec48b5a.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (148).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_121_jpg.rf.9e07da4337a1aeae561b9a7c247ff1b4.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (61).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_125_jpg.rf.279c8d9eeaab9c2038073ee320266ab5.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (99).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_127_jpg.rf.c439f0176110f53c7fea9927674a07e2.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (110).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_129_jpg.rf.f312ee2e43ff9340f5884412eeb18e7c.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (121).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_13_jpg.rf.63593abe039a06c7ca1df345b1eca593.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (16).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_17_jpg.rf.035419e8d0c4fe1273270301b7194aab.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (53).jpg,8
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_17_jpg.rf.22f34252636caf31662b7f2e40e81769.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (53).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_19_jpg.rf.2312ec91e5cc661a119ab36b0ce32a90.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (75).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_1_jpg.rf.60d3cbd830bd2b0afee52d11679c6ec8.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (1).png,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_1_jpg.rf.94672f539a429b356d2e13c967d15780.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (1).png,6
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_21_jpg.rf.969729bd238f8cb7d63f521e4bd1d94c.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (11).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_23_jpg.rf.23c9a46acbecdf819e9eef02f3007cbd.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (2).png,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_27_jpg.rf.0bdf6c9e5add3d08a2f81b236886a135.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (119).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_29_jpg.rf.257083fe406f77a9f68a2f07b919163d.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (133).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_31_jpg.rf.4bdb73d9901aa8029eb757bc7da7fd56.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (20).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_35_jpg.rf.cbc0350843ad6a99ca9fc58bb4a7da17.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (70).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_37_jpg.rf.870430c9c751f608b489c478b397424c.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (72).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_39_jpg.rf.8e65442aa4c841ec0079bfc206df1c2f.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (74).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_3_jpg.rf.e245a295b211d2575e938d4e29f90faf.jpg,D:\DATASETS\DATASET-1\val\Electrical-damage\Electrical (71).jpg,2
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_43_jpg.rf.4e7533d3f93b8110978e5f2cf858d7ae.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (79).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_43_jpg.rf.9df541f2acf4c87fb8340c00b874da0a.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (79).jpg,4
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_47_jpg.rf.f27297528ae7e785e2968b0f40ac9a77.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (85).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_51_jpg.rf.5044521c7529b043cd3a7f49fdb56469.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (90).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_55_jpg.rf.272c56c84382ff3a51655ec3edb8e797.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (109).jpg,4
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_55_jpg.rf.3d23b1945d20a2bc34e5302f80a2f34e.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (109).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_57_jpg.rf.e5fd93dce7e4019c61da81f66bd6b30e.jpg,D:\DATASETS\DATASET-1\val\Electrical-damage\Electrical (96).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_59_jpg.rf.1715ebe1744ff58a9e46dcde816451f9.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (97).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_59_jpg.rf.4723e698a3f7c0b530cdf8e73e76b60d.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (97).jpg,4
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_61_jpg.rf.778524c92831d260ffb6dc6518ce8795.jpg,D:\DATASETS\DATASET-1\val\Electrical-damage\Electrical (4).png,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_63_jpg.rf.3ddd6b724b70efa84a49545ff9f42b86.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (101).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_65_jpg.rf.1f1946989d45193e71f8056f7ea274a2.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (103).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_67_jpg.rf.e6225cee8d2c507782f43d6adea3411f.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (106).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_69_jpg.rf.0a74b07a56cb9eab59c4c41bbcfe05f8.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (116).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_71_jpg.rf.5ab1888daeb148ef97ac3e726d558be4.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (118).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_71_jpg.rf.6c454522f385221468c42783267a2f61.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (118).jpg,6
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_73_jpg.rf.30eef19485375f59735723f1335088f8.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (135).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_77_jpg.rf.aef5d09368815320ac45c1ee7537b8f2.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (141).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_79_jpg.rf.a08fbfb8e1d603425f7ee04fdecf68f8.jpg,D:\DATASETS\DATASET-1\val\Electrical-damage\Electrical (142).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_7_jpg.rf.b0fffecf915e0abe7c8dd17e9dae297c.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (113).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_7_jpg.rf.d273bbd34af175cc6f525142b2b749e2.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (113).jpg,6
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_83_jpg.rf.f7261a85f35b5fb03282d8714adacf12.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (146).jpg,2
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_89_jpg.rf.97e512dae07b444bd538d6a6b6f11bc0.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (10).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_91_jpg.rf.28fd3b623eaeb0f643aa13fa39130d6a.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (13).jpg,8
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_91_jpg.rf.3d68ffc7a4413052d6256a78944eb80f.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (13).jpg,8
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_91_jpg.rf.5c7191439555b72093bf6dddcaaf1eb5.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (13).jpg,0
+Electrical-damage,D:\DATASETS\NEW-DATASET\ELECTRICAL DAMAGE\Electrical_Damge_93_jpg.rf.8f8fa4fa48af433ab7e61bae84609261.jpg,D:\DATASETS\DATASET-1\train\Electrical-damage\Electrical (18).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_349_jpg.rf.a652768839a2d427e030c34a6cb51409.jpg,D:\DATASETS\DATASET-1\val\Physical-Damage\Physical (85).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_351_jpg.rf.844397d1294e010691d17a8ea77630d7.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (104).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_351_jpg.rf.e7d6dd02f38c3492ee7dfd0f6f4abdd8.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (104).jpg,8
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_353_jpg.rf.4137e1e38890348e90b2154443146fbc.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (107).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_355_jpg.rf.0dcb82162073dcc609329fa6f3fb00f0.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (14).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_359_jpg.rf.f18fba34b0eae2ee9850de546714f5c0.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (47).jpg,2
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_361_jpg.rf.55a2d7600d9e460c357883560eb69627.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (59).jpg,4
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_361_jpg.rf.615210e0f64cf0f22261483231cc56b0.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (59).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_363_jpg.rf.93bcbc3b595e7958bd09967fb1dd5a9c.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (54).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_365_jpg.rf.945aa2d088b96458787504e8328e4df2.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (62).jpg,2
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_367_jpg.rf.4229f5cb8226205dacd686af57972d44.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (65).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_371_jpg.rf.4e28486cb076f4b408b6578c18d4d2b0.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (67).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_373_jpg.rf.1ddd3d02f2d3b8e8ecd40412a739c85d.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (59).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_375_jpg.rf.2738f65fa84ee830a71384afc328054a.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (77).jpg,2
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_375_jpg.rf.324f9f15186493f0de42e033e103f7b1.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (77).jpg,6
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_377_jpg.rf.34f339e0497857bbd2d50dc5e51af546.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (30).jpg,2
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_383_jpg.rf.fb22fce78f1381c3ddefb1d23c79b540.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (86).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_385_jpg.rf.3a9830fa884842a7ca0ef0941f7f3be9.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (90).jpg,6
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_385_jpg.rf.f94bdc7b1c01a41b4a96fc965d46ff03.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (90).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_387_jpg.rf.c420691666675c9066b245f2a6574b5a.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (74).jpg,4
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_387_jpg.rf.f7071a5cf43bc0b7f900deb86f6c20f9.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (74).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_389_jpg.rf.1222bb0b59d1b547ee8a32691291572f.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (111).jpg,6
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_389_jpg.rf.a8d17edc36423080aa4dabaef64e3311.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (111).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_391_jpg.rf.9a390022c95990c9a21325773d3758de.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (102).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_395_jpg.rf.ab1d739503799ed9309cbda1e70d3d18.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (109).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_397_jpg.rf.23f7cee89ff8690c047d33c85a117ce4.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (112).jpg,4
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_397_jpg.rf.ab6956cd0b608bfadb566e59bd523753.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (112).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_401_jpg.rf.10dbb325431ce46e65ad15ae482d547c.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (116).jpg,8
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_401_jpg.rf.2aec5c1cf883c1f4b120dfde663ec3c7.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (116).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_403_jpg.rf.2a50179dc0e28af1b8499b7402d8c7a8.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (117).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_405_jpg.rf.0e0a1b15bfa7d9f39e6897d2486d9987.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (122).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_407_jpg.rf.840186f7298bca9057fe422720c9aea8.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (125).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_409_jpg.rf.4e67fcffd45632e43dc8633c6597aa61.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (126).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_415_jpg.rf.5579ec09d67f6a270b1424e48e57a285.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (135).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_421_jpg.rf.92f003f5343f64513ff28bfc36da03a6.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (145).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_425_jpg.rf.24866b1c54029025cb72e30678d25b37.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (147).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_427_jpg.rf.7ea0c70c0c8361a39689a23e6653cace.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (149).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_427_jpg.rf.f4139644f4bb4526ca7d29dff4432fc5.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (149).jpg,4
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_429_jpg.rf.0cc2bb3c73a59bdfe95219b2fc1b2a35.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (4).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_429_jpg.rf.acf972826fa6c0849bd6918dbcbe1eec.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (4).jpg,4
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_431_jpg.rf.8452fc78afc89ce00a838c9767775de8.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (7).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_433_jpg.rf.4d2181e1402e4ef42ccadb0f9c75d773.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (9).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_437_jpg.rf.98ee322e2bb0aa51fe871fa4b24fc75f.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (15).jpg,6
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_437_jpg.rf.baea1100709485f4265567f85eec8903.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (15).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_439_jpg.rf.def07bd0f459170dfad40294231a5955.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (17).jpg,4
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_439_jpg.rf.fcb0002765f109d2aaf6dede8284d8ed.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (17).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_443_jpg.rf.96b12e34fea1c8e8efb1e60b00b46e76.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (20).jpg,8
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_443_jpg.rf.eeb8138f9fd545e9745d4d18490eb0ec.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (20).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_461_jpg.rf.b123cc6ca2c697f76286d6cc86f24947.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (59).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_555_jpg.rf.f93ae7c60b2a142b0dfb75153eb74c08.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (54).jpg,0
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_561_jpg.rf.e2d89928c128a7812a656e32f148e637.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (131).jpg,6
+Physical-Damage,D:\DATASETS\NEW-DATASET\physical damage\Physical_Damge_5_jpg.rf.6cc4778c7c34a39184dc1f99bfb67db1.jpg,D:\DATASETS\DATASET-1\train\Physical-Damage\Physical (130).jpg,2
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_10_jpg.rf.d9502e89c4e1e2330a0f98ac845ea510.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (128).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_13_jpg.rf.8dd5d9fd68e0039fc1d6f411860cb639.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (4).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_15_jpg.rf.5256189b5dd9414d37af8212e8dfe24b.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (5).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_17_jpg.rf.438e9ec4b05e67d19b5031c2e51daa9d.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (47).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_19_jpg.rf.e9ba914fc1c622c30052d7afef860d7e.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (173).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_1_jpg.rf.6a19c2af1f0e84466e56e4c925b0fbea.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (166).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_21_jpg.rf.c195dc20e0e7cb0575ee451cb87729f3.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (9).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_23_jpg.rf.15cf69877c2d51f3ce08c339d846d627.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (11).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_23_jpg.rf.b3c6c94c89f2767bcd53da411c9bec32.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (11).jpg,6
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_27_jpg.rf.b1611afb1786765bb120121a9cdc33b9.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (160).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_31_jpg.rf.207ce678a9879d1b47235aec17e33135.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (29).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_37_jpg.rf.42c014bc98cc4fae81f64724fd9dae04.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (109).jpg,6
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_37_jpg.rf.4c526c5434e8472cc0a38bbeb2b56842.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (109).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_3_jpg.rf.54ec200c294fc1633df6e53603fe3d7e.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (47).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_3_jpg.rf.61d623be05556652621c94391c6152ab.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (47).jpg,2
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_41_jpg.rf.7949026d4aa50e34f6f1eb4d03f389d8.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (176).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_43_jpg.rf.08d66117f31e29b8bb93832e90b4e196.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (10).jpg,8
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_43_jpg.rf.a20d5bc08d875b0cf021a18a084b1e03.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (10).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_45_jpg.rf.53049d935c4bb6af274bcc87309b9152.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (37).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_47_jpg.rf.05963cb6c4f437b16be56abba1d3dd8a.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (130).jpg,6
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_47_jpg.rf.8977f4f3524592bcefada5cab25e951f.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (130).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_53_jpg.rf.1391ee3acc26cdc991122176a727c9e8.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (36).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_55_jpg.rf.97b76c0c0ac1f397d63c6f5c5d3da0ea.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (19).jpg,4
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_55_jpg.rf.ce96a9c0c31bb7209e5f37240400c90c.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (19).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_57_jpg.rf.5ddd5a59af01d9e7abbc745a45ef319a.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (88).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_59_jpg.rf.0057051187cf5450e08edfcd2b5723e5.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (97).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_5_jpg.rf.922fae97d209713ef938de079fb72e74.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (50).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_5_jpg.rf.aa631c1be39ed5363544731fb23faa70.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (50).jpg,8
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_61_jpg.rf.79554dfbfb7a455a5b9376b0594e436f.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (101).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_61_jpg.rf.c545efa0132d518aa4aee73b43da979e.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (101).jpg,8
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_65_jpg.rf.51d23c4228d6ec4c17c39aa163709677.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (107).jpg,6
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_65_jpg.rf.e90d0ca7719583974a5fbdf894e6b986.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (107).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_69_jpg.rf.0052d5f223a43c29c2747a5e0b8bda84.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (12).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_75_jpg.rf.ac333e537d043ddb8bd5092e1b529c30.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (125).jpg,2
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_77_jpg.rf.a3c713cf1e0503c8f61feef82ea7726f.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (126).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_79_jpg.rf.688f1a78c3d598c863f0530c67512786.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (127).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_7_jpg.rf.1e1292a70dca4886070f1af0744d4b7c.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (90).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_81_jpg.rf.1011d099dcc2d707310393326e78e4d1.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (130).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_81_jpg.rf.ef045363079e5faf8eea6a9f9f700d79.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (130).jpg,0
+Snow-Covered,D:\DATASETS\NEW-DATASET\SNOW COVERED\Snow_83_jpg.rf.3b9511f6ed884764f33713d2c8c7868c.jpg,D:\DATASETS\DATASET-1\train\Snow-Covered\Snow (128).jpg,0

@@ -1,0 +1,74 @@
+{
+  "hamming_loss": 0.12280701754385964,
+  "subset_accuracy": 0.29473684210526313,
+  "micro_f1": 0.4444444444444444,
+  "macro_f1": 0.36801503094606547,
+  "model": "custom",
+  "mode": "multilabel",
+  "params": 3305414,
+  "size_mb": 39.72,
+  "ms_per_image": 12.45,
+  "epochs_run": 20,
+  "per_class": {
+    "Bird-drop": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 17.0
+    },
+    "Clean": {
+      "precision": 0.75,
+      "recall": 0.3333333333333333,
+      "f1-score": 0.46153846153846156,
+      "support": 18.0
+    },
+    "Dusty": {
+      "precision": 0.875,
+      "recall": 0.4375,
+      "f1-score": 0.5833333333333334,
+      "support": 16.0
+    },
+    "Electrical-damage": {
+      "precision": 1.0,
+      "recall": 0.15384615384615385,
+      "f1-score": 0.26666666666666666,
+      "support": 13.0
+    },
+    "Physical-Damage": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 15.0
+    },
+    "Snow-Covered": {
+      "precision": 1.0,
+      "recall": 0.8125,
+      "f1-score": 0.896551724137931,
+      "support": 16.0
+    },
+    "micro avg": {
+      "precision": 0.9032258064516129,
+      "recall": 0.29473684210526313,
+      "f1-score": 0.4444444444444444,
+      "support": 95.0
+    },
+    "macro avg": {
+      "precision": 0.6041666666666666,
+      "recall": 0.28952991452991456,
+      "f1-score": 0.36801503094606547,
+      "support": 95.0
+    },
+    "weighted avg": {
+      "precision": 0.5947368421052631,
+      "recall": 0.29473684210526313,
+      "f1-score": 0.3731844199357811,
+      "support": 95.0
+    },
+    "samples avg": {
+      "precision": 0.29473684210526313,
+      "recall": 0.29473684210526313,
+      "f1-score": 0.29473684210526313,
+      "support": 95.0
+    }
+  }
+}

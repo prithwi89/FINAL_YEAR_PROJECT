@@ -1,0 +1,5 @@
+model,mode,macro_F1,hamming_loss,accuracy,params_M,size_MB,ms_per_img
+custom,multilabel,0.368,0.1228,0.2947,3.31,39.72,12.45
+efficientnet,multilabel,0.845,0.0526,0.7895,4.21,19.03,155.93
+mobilenet_ft,multilabel,0.8749,0.0439,0.8211,2.42,24.47,80.89
+mobilenet,multilabel,0.8516,0.0509,0.7895,2.42,11.61,84.85

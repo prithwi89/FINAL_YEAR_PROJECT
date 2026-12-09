@@ -1,0 +1,10 @@
+{
+  "model": "mobilenet_ft",
+  "mode": "multilabel",
+  "hamming_loss": 0.043859649122807015,
+  "subset_accuracy": 0.8210526315789474,
+  "macro_f1": 0.8749159663865546,
+  "params": 2422726,
+  "size_mb": 24.47,
+  "ms_per_image": 80.89
+}
