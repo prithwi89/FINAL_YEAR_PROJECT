@@ -4,6 +4,10 @@ A deep-learning system that inspects solar panel images and detects defects and 
 
 Final-year B.Tech project, Academy of Technology, Kolkata.
 
+## Screenshot
+
+![Streamlit app](images/app_screenshot.png)
+
 ## Features
 
 - **Multi-label classification** of panel condition into 6 classes:
